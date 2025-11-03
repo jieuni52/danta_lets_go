@@ -1,0 +1,54 @@
+# =========================
+# DANTA Project Git Ignore
+# =========================
+
+# 1️⃣ Secrets / 환경설정
+.env
+.env.*
+
+# 2️⃣ Data (원본/가공 파일은 깃에 올리지 않음)
+data/*
+!data/raw/.gitkeep
+!data/proc/.gitkeep
+
+# 3️⃣ Logs
+logs/*
+!logs/.gitkeep
+
+# 4️⃣ Python 자동 생성 파일
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pkl
+
+# 5️⃣ Jupyter / Notebook
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# 6️⃣ 가상환경
+.venv/
+myenv/
+venv/
+Scripts/
+Include/
+Lib/
+
+# 7️⃣ VSCode / IDE
+.vscode/
+.idea/
+*.code-workspace
+
+# 8️⃣ OS 자동 생성 파일
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 9️⃣ 빌드 / 패키징 관련
+build/
+dist/
+*.egg-info/
+MANIFEST
+
+# 10️⃣ 기타
+*.log
